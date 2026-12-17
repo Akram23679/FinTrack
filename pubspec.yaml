@@ -1,0 +1,47 @@
+name: fintrack
+description: Personal Finance Tracker — track income, expenses and subscriptions
+publish_to: 'none'
+version: 1.1.0+2
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # ── Storage ──────────────────────────────
+  # Saves all transactions on the phone — works 100% offline
+  hive_flutter: ^1.1.0
+
+  # ── Charts ───────────────────────────────
+  # Donut and bar charts on the Stats screen
+  fl_chart: ^0.68.0
+
+  # ── Fonts ────────────────────────────────
+  # DM Sans for the app UI
+  google_fonts: ^6.2.1
+
+  # ── Date & Money Formatting ──────────────
+  # "Dec 17, 2026" and "₹1,20,000.00"
+  intl: ^0.19.0
+
+  # ── PDF Report ───────────────────────────
+  pdf: ^3.10.8
+  path_provider: ^2.1.2   # folder to save the PDF in
+  open_filex: ^4.3.4      # opens the PDF after saving
+
+  cupertino_icons: ^1.0.6
+
+  material_ui: any
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Noto Sans is loaded by report_service.dart for the PDF (has the ₹ glyph)
+  assets:
+    - assets/fonts/

@@ -1,0 +1,13 @@
+# Analyzer and lint settings. Run `flutter analyze` to check the project.
+# All available lints: https://dart.dev/lints
+analyzer:
+  exclude:
+    - build/**
+    - android/**
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_single_quotes: true
+    prefer_final_locals: true
+    unawaited_futures: true
